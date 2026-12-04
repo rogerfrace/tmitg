@@ -66,12 +66,17 @@
 	<h1 itemprop="name">Underworld</h1>
 	<div itemscope itemtype="https://schema.org/MusicRelease" itemprop="albumRelease">
 		<p class="notopmargin">(<span itemprop="catalogNumber">dxm-001-cd</span>) <span itemprop="recordLabel">Deus ex Musica</span> &copy;<span itemprop="copyrightYear">1997</span><br />
-		full-length CD released <time datetime="1997-12-16" itemprop="datePublished">16 December 1997</time><br />
-		Out of print.<br />
-		*A limited quantity was re-released in<br />
-		CD-R format with original artwork in 2005<br />
-		which is also no longer available.</p>
+		full-length CD released <time datetime="1997-12-16" itemprop="datePublished">16 December 1997</time> (out of print)<br />
+		*A limited quantity was re-released in CD-R format with original artwork in 2005</p>
 		<meta itemprop="musicReleaseFormat" content="CDFormat" />
+		<meta itemprop="datePublished" content="1997-12-16" />
+		<meta itemprop="identifier" data-upc="gtin12" content="792733800421">
+	</div>
+	<div itemscope itemtype="https://schema.org/MusicRelease" itemprop="albumRelease">
+		<p class="notopmargin">(<span itemprop="catalogNumber">dxm-013-cd</span>) <span itemprop="recordLabel">Deus ex Musica</span><br />CD reissue released <time datetime="2026-12-16" itemprop="datePublished">16 December 2026</time></p>
+		<meta itemprop="musicReleaseFormat" content="CDFormat" />
+		<meta itemprop="datePublished" content="2026-12-16" />
+		<meta itemprop="identifier" data-upc="gtin13" content="5064043037343">
 	</div>
 </section> <!-- end album info div -->
 
@@ -122,7 +127,12 @@ $lyricsfile and videoname do not include .html
 	<meta itemprop="gtin12" content="<?=$fbog['og:upc'];?>">
 	<meta itemprop="lowprice" content="8.00">
 	<h2 class="wai">Buy links</h2>
-	
+
+	<fieldset><legend>CD Reissue</legend>
+	<div class="buynow" itemprop="offers" itemscope itemtype="https://schema.org/Offer"><meta itemprop="seller" content="ElasticStage"><meta itemprop="priceCurrency" content="USD"><meta itemprop="price" content="12.90"><a rel="noopener noreferrer" itemprop="url" href="https://elasticstage.com/tmitg" onclick="gtag('event','add_to_cart',{'event_category':'ecommerce','event_label':'ElasticStage'});"><img src="images/elasticstage.png" width="200" height="73" class="elasticstage" alt="Available at ElasticStage" /></a></div>
+	</fieldset>
+	<br>
+	<fieldset><legend>Digital</legend>
 	<div class="buynow" itemprop="offers" itemscope itemtype="https://schema.org/Offer"><meta itemprop="seller" content="Bandcamp"><meta itemprop="priceCurrency" content="USD"><meta itemprop="price" content="8.00"><a rel="noopener" rel="noopener noreferrer" itemprop="url" href="https://tmitg.bandcamp.com/album/underworld" onclick="gtag('event','add_to_cart',{'event_category':'ecommerce','event_label':'Bandcamp'});"><img src="images/bandcamp.png" width="200" height="73" class="bandcamp" alt="Available at Bandcamp" /></a></div>
 
 	<div itemprop="potentialAction" itemscope itemtype="https://schema.org/ListenAction"><a itemprop="target" rel="noopener noreferrer" href="https://open.spotify.com/album/5niPy3PnDV5ufsYdPski6z?si=TKtmXiXNSXa07GAUnlth0w" onclick="gtag('event','add_to_cart',{'event_category':'ecommerce','event_label':'Spotify'});"><img src="images/listen-on-spotify.png" width="200" height="73" class="spotify" alt="Listen on Spotify" /></a></div>
@@ -130,7 +140,8 @@ $lyricsfile and videoname do not include .html
 	<div><a rel="noopener noreferrer" href="https://geo.music.apple.com/us/album/underworld/79330423?itsct=music_box&amp;itscg=30200&amp;at=1000l35Bw&amp;app=music&amp;ls=1" style="display: inline-block; overflow: hidden; border-top-left-radius: 13px; border-top-right-radius: 13px; border-bottom-right-radius: 13px; border-bottom-left-radius: 13px; width: 200px; height: 66px;"><img src="https://tools.applemediaservices.com/api/badges/listen-on-apple-music/badge/en-US?size=200x66&amp;releaseDate=911260800&h=2a228b31e257e98a6df450534b39a091" alt="Listen on Apple Music" style="border-top-left-radius: 13px; border-top-right-radius: 13px; border-bottom-right-radius: 13px; border-bottom-left-radius: 13px; width: 200px; height: 66px;"></a></div>
 	
 	<div class="buynow" itemprop="offers" itemscope itemtype="https://schema.org/Offer"><meta itemprop="seller" content="Amazon.com"><a rel="noopener noreferrer" itemprop="url" href="https://amzn.to/3krCPfu" onclick="gtag('event','add_to_cart',{'event_category':'ecommerce','event_label':'Amazon'});"><img src="images/amazonmp3.png" width="200" height="67" class="amazon" alt="Buy Now from Amazon" /><small class="block">(paid link)</small></a><img class="wai" src="https://www.assoc-amazon.com/e/ir?t=&amp;l=as2&amp;o=1&amp;a=B0014EU0V0&amp;camp=217153&amp;creative=399701" width="1" height="1" alt="" style="border:none !important; margin:0px !important;" /></div>
-	
+	</fieldset>
+
 </section> <!-- end buy button div -->
 
 

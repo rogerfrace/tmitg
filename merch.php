@@ -353,16 +353,17 @@ $validUntil = date('Y-m-d',strtotime(date("Y-m-d", time()) . " + 365 day"));
 	<em property="name">Underworld</em></h2>
 	<meta property="sku" content="dxm-001-cd" />
 	<span property="mpn">dxm-001-cd</span> &copy;<span property="releaseDate">1997</span><br />
+	<span property="mpn">dxm-013-cd</span> &copy;<span property="releaseDate">2026</span><br />
 	(<span property="description">full-length CD</span>)
 	<div class="pricecart" property="offers" typeof="Offer">
 		<a property="url" href="/underworld.php">more information <span class="wai">about Underworld</span></a><br />
-		<strong class="price" style="color:#E00;"><small>Out of Print</small></strong>
-		<meta property="availability" content="https://schema.org/SoldOut">
+		<meta property="availability" content="https://schema.org/OnlineOnly">
 		<meta property="priceCurrency" content="USD" />
-		<meta property="price" content="8.00" />
+		<strong class="price" property="price" content="8.00">$8 <small>(digital)</small></strong>
 		<meta property="priceValidUntil" content="<?=$validUntil;?>" />
 		<meta property="gtin12" content="792733800421" />
 		<a class="atcss" href="https://tmitg.bandcamp.com/album/underworld" onclick="gtag('event','add_to_cart',{'event_category':'ecommerce','event_label':'Bandcamp'});">Buy Digital <span class="wai">: Underworld</span></a>
+		<div style="margin-top:3px;"><a class="atcss" href="https://elasticstage.com/tmitg" onclick="gtag('event','add_to_cart',{'event_category':'ecommerce','event_label':'ElasticStage'});">Buy CD Reissue <span class="wai">: Underworld</span></a></div>
 	</div>
 </div>
 </section> <!-- /itemcontainer -->
